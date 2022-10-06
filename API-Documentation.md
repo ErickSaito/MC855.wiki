@@ -1,4 +1,9 @@
 GET /weather
+QUERY PARAMS
+latitude
+longitude
+
+ex: /weather?latitude=-22.8516066&longitude=-47.0875054
 
 PAYLOAD
   ```

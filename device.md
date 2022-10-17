@@ -1,6 +1,6 @@
 Domain used to manage user's devices.
 
-## `/sync`
+## `device/sync`
 - **Method**: POST
 - Sync user's device tokens, so it's possible to receive push notifications from the server. 
 

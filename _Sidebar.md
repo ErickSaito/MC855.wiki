@@ -1,8 +1,6 @@
-# Home [home]
 # API
-* [weather][weather]
-* [devices][usermanual]
+* [weather][weather_link]
+* [device][devices_link]
 
-[home]: https://github.com/ErickSaito/MC855/wiki/Home
-[devices]: https://github.com/ErickSaito/MC855/wiki/devices
-[weather]: https://github.com/ErickSaito/MC855/wiki/API-Documentation
+[devices_link]: https://github.com/ErickSaito/MC855/wiki/devices
+[weather_link]: https://github.com/ErickSaito/MC855/wiki/API-Documentation

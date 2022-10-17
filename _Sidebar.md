@@ -1,8 +1,8 @@
-# My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+# Home [home]
+# API
+* [weather][weather]
+* [devices][usermanual]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/ErickSaito/MC855/wiki/Home
+[devices]: https://github.com/ErickSaito/MC855/wiki/devices
+[weather]: https://github.com/ErickSaito/MC855/wiki/API-Documentation
